@@ -1,0 +1,143 @@
+@media screen and (min-width: 900px) and (max-width: 1200px) {
+  .sidebar {
+    display: none;
+  }
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+
+    grid-template-areas:
+      "header header"
+      "hero hero"
+      "income activity"
+      "month-expen charts"
+      "budget count-summry"
+      "credit-card credit-card ";
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "income"
+      "activity"
+      "hero"
+      "month-expen"
+      "budget"
+      "charts"
+      "count-summry"
+      "credit-card";
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .Header,
+  .grid-table,
+  .chart-card,
+  .budget-container,
+  .count-summry {
+    width: 70%;
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .activity,
+  .income,
+  .month-expen,
+  .count-summry {
+    width: 65%;
+  }
+
+  .table-row {
+    grid-template-columns: 2fr 1fr 1fr;
+    padding: 10px;
+  }
+
+  .table-row div:nth-child(2),
+  .table-row div:nth-child(3) {
+    display: none;
+  }
+
+  .flip-card {
+    width: 100%;
+    max-width: 320px;
+    height: 180px;
+    margin-left: auto;
+  }
+
+  .chart-container {
+    gap: 10px;
+  }
+
+  .bar {
+    width: 8px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "income"
+      "activity"
+      "hero"
+      "month-expen"
+      "budget"
+      "charts"
+      "count-summry"
+      "credit-card";
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .Header,
+  .grid-table,
+  .chart-card,
+  .budget-container {
+    width: 50% ;
+    margin-right: 0 ;
+    margin-left: 0 ;
+  }
+
+  .activity,
+  .income,
+  .month-expen,
+  .count-summry {
+    width: 45%;
+  }
+
+  .table-row {
+    grid-template-columns: 2fr 1fr 1fr;
+    padding: 10px;
+  }
+
+  .table-row div:nth-child(2),
+  .table-row div:nth-child(3) {
+    display: none;
+  }
+
+  .flip-card {
+    margin-left: auto;
+    width: 50%;
+    max-width: 320px;
+    height: 180px;
+  }
+
+  .chart-container {
+    gap: 10px;
+  }
+
+  .bar {
+    width: 8px;
+  }
+}
